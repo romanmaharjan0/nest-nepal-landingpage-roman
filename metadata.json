@@ -1,0 +1,8 @@
+
+{
+  "name": "Nest Nepal - Next-Gen Cloud Hosting",
+  "description": "A high-performance landing page for Nest Nepal, featuring AI-powered domain brainstorming, premium hosting plans, and modern responsive design using Tailwind CSS and Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
